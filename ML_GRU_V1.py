@@ -110,9 +110,9 @@ torch.use_deterministic_algorithms(True)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_2990.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_plus_1746.csv"),
+    Path("/data/loto7_4736_k99.csv"),
+    Path("/data/loto7_4736_k99_loto_2990.csv"),
+    Path("/data/loto7_4736_k99_loto_plus_1746.csv"),
 )
 
 
@@ -3288,17 +3288,17 @@ Dynamic Pairwise Distribution | Exact Viterbi MAP
 loto7_4736_k99.csv
 VALIDACIJA | NLL 16.54671285
 TEST       | NLL 16.54793188
-NEXT       | 08 11 18 26 33 38 39
+NEXT       | 08 x 18 y 33 z 39
 
 loto7_4736_k99_loto_2990.csv
 VALIDACIJA | NLL 16.54342310
 TEST       | NLL 16.55215039
-NEXT       | 04 05 09 15 16 25 31
+NEXT       | 04 x 09 y 16 z 31
 
 loto7_4736_k99_loto_plus_1746.csv
 VALIDACIJA | NLL 16.54817657
 TEST       | NLL 16.54479390
-NEXT       | 07 11 16 19 20 34 35
+NEXT       | 07 x 16 y 20 z 35
 
 ==================================================================
 """
